@@ -1,0 +1,16 @@
+target/
+.mvn/wrapper/maven-wrapper.jar
+*.log
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Configuración local de Claude Code (rutas de esta máquina y notas personales)
+.mcp.json
+CLAUDE.md
+.claude/settings.local.json
